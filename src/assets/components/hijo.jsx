@@ -1,8 +1,8 @@
 import {useContext} from "react"
-import AppCOntext from "../contest/Appontest"
+import AppContext from "../contest/Appontest"
 
 const Hijo = () =>{
-    const padre = useContext(AppCOntext)
+    const padre = useContext(AppContext)
 
     return(
         <div>

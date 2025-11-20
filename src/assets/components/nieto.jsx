@@ -1,10 +1,10 @@
 import {useContext} from "react"
-import AppCOntext from "../contest/Appontest"
+import AppContext from "../contest/Appontest"
 
 
 const Nieto = () =>{
 
-    const nombre = useContext(AppCOntext)
+    const nombre = useContext(AppContext)
     return(
         <div>
             <h1>Nieto {nombre} </h1>

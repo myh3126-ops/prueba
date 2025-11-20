@@ -2,12 +2,12 @@ import"./app.css"
 import Nieto from "./assets/components/nieto"
 
 import Padre from "./assets/components/padre"
-import AppCOntext from "./assets/contest/Appontest"
+import AppContext from "./assets/contest/Appontest"
 
 
 
 
-const app  = ( )=>{
+const App  = ( )=>{
    const nombre = "Huguito"
    const padr= "hugo"
    
@@ -15,17 +15,15 @@ const app  = ( )=>{
   return(
     <div className="apps">
 
-      <AppCOntext.Provider value={nombre} >
+      <AppContext.Provider value={nombre} >
       <Nieto nombre ={nombre}/>
-      </AppCOntext.Provider>
+      </AppContext.Provider>
 
-      <AppCOntext.Provider value={padr} >
-      <Padre nombre ={padr}/>
-      </AppCOntext.Provider>
+     
       
- */}
-    </div>
-  )
-}
+ 
+        </div>
+  );
+};
 
-export default app
+export default App
